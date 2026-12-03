@@ -5,7 +5,8 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
-
+permissions:
+  contents: read
 jobs:
   test:
     name: 01 - Tests unitaires
